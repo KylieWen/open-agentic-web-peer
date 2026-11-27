@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Static Atlas City Guide peer agent website.">
+  <title>Atlas City Guide · Open Agentic Web local MVP</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./ui.js"></script>
+</head>
+<body data-site="peer">
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Atlas home"><span class="brand-mark atlas">A</span><span>Atlas<small>City guide</small></span></a>
+    <div class="local-badge"><span class="pulse"></span> Peer publisher · GitHub Pages static</div>
+  </header>
+  <main>
+    <section class="hero peer-hero">
+      <div><p class="eyebrow">Open Agentic Web · peer site</p><h1>A city guide<br><span>that travels as data.</span></h1><p class="lede">Atlas publishes a two-agent graph. Harbor can load and execute it locally after approval.</p></div>
+      <div class="hero-note"><span class="note-number">02</span><p>No peer code.<br>No peer inference.<br>No silent credential sharing.</p></div>
+    </section>
+    <section class="workspace peer-workspace">
+      <div class="column">
+        <article class="card network-card"><div class="card-heading"><span class="step">01</span><div><p class="kicker">Peer network</p><h2>Published by Atlas</h2></div></div><div id="local-network" class="loading">Reading local manifest…</div></article>
+        <article class="card privacy-card"><p class="kicker">Composition rule</p><h2>Caller inherited.</h2><p>When Harbor loads this network, Atlas’s router metadata is informational. The graph uses Harbor’s active router, limits, actions, and consent policy.</p><p class="hint">You can also run the network directly on this origin as a local demonstration.</p></article>
+      </div>
+      <div class="column console-column">
+        <article class="card task-card"><div class="card-heading"><span class="step">02</span><div><p class="kicker">Direct task</p><h2>Create a city brief</h2></div></div><form id="run-form"><label for="inquiry">Request</label><textarea id="inquiry" rows="4" required>Create a rainy-day Seattle brief from the static local catalog.</textarea><button id="run-button" class="button primary" type="submit" disabled>Run city guide <span aria-hidden="true">→</span></button></form><p id="run-status" class="run-status" role="status" aria-live="polite">Waiting for local network validation.</p></article>
+        <article class="card result-card"><div class="card-heading compact"><p class="kicker">Result</p><h2>Structured city brief</h2></div><div id="result" class="empty-state">No task has run yet.</div></article>
+        <article class="card trace-card"><div class="card-heading compact"><p class="kicker">Observable execution</p><h2>Runtime trace</h2></div><ol id="trace" class="trace"><li class="empty-state">Events will appear here.</li></ol></article>
+      </div>
+    </section>
+  </main>
+  <footer>Public static artifacts. This sample does not verify hours, availability, bookings, or business outcomes.</footer>
+  <dialog id="write-dialog" aria-labelledby="write-title"><form method="dialog" class="dialog-body"><p class="kicker">User-owned write</p><h2 id="write-title">Confirm local action</h2><p id="write-description"></p><pre id="write-arguments"></pre><div class="dialog-actions"><button value="cancel" class="button secondary">Cancel</button><button id="approve-write" value="approve" class="button primary">Confirm write</button></div></form></dialog>
+</body>
+</html>

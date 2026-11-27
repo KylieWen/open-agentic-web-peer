@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "site": {
+    "name": "Atlas City Guide",
+    "description": "A loopback peer publisher whose agents execute in the caller's browser."
+  },
+  "llm_router": {
+    "type": "client-static-scripted",
+    "base_url": null,
+    "model": "local-scripted-1",
+    "mode": "static",
+    "notice": "A caller runtime never adopts this peer router metadata."
+  },
+  "networks": [
+    {
+      "name": "city_guide",
+      "front_man": "city_guide",
+      "hocon": "city_guide.network.json",
+      "description": "Builds a short rainy-day city brief from a registered caller-site action."
+    }
+  ],
+  "links": "links.json",
+  "peer_policy": {
+    "mode": "deny-all",
+    "allowed_origins": []
+  }
+}

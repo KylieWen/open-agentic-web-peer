@@ -1,0 +1,20 @@
+{
+  "data_status": "demonstration-only",
+  "notice": "Static local sample data; opening hours, availability, and business outcomes are not verified.",
+  "cities": {
+    "Seattle": [
+      {
+        "name": "MoPOP",
+        "category": "indoor museum",
+        "area": "Seattle Center",
+        "note": "A rain-friendly museum stop in this local sample itinerary."
+      },
+      {
+        "name": "Seattle Public Library Central Branch",
+        "category": "indoor public space",
+        "area": "Downtown",
+        "note": "A quiet indoor stop in this local sample itinerary."
+      }
+    ]
+  }
+}
